@@ -1,0 +1,12 @@
+{
+  "manifest_version": 1,
+  "type": "module",
+  "id": "servicehitechcloudservices",
+  "name": "HiTechCloud Managed & Network Services",
+  "version": "0.1.0",
+  "description": "Resell HiTechCloud Managed & Network Services (my.hitechcloud.vn) through the HiTechCloud User API.",
+  "author": {"name": "HiTechCloud", "url": "https://hitechcloud.vn"},
+  "license": "MIT",
+  "homepage_url": "https://github.com/hitechcloudvn/hitechcloud-fossbilling-services",
+  "requires": {"fossbilling": ">=0.8.0", "php": ">=8.3", "modules": {}}
+}
